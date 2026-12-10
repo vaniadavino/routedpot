@@ -32,20 +32,48 @@ void parity_count() {
     (void)odds;
 }
 
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
 extern "C" int swift_vale();
-extern "C" void golden_fjord();
-extern "C" void brisk_prism();
-extern "C" void cedar_boulder();
-extern "C" void verdant_thorn();
+extern "C" void misty_quartz();
+extern "C" void prime_summit();
+extern "C" void sable_meadow();
+extern "C" void radiant_lantern();
 
 int main() {
     cube_value();
     gcd_triple();
     factorial_sum();
     parity_count();
-    golden_fjord();
-    brisk_prism();
-    cedar_boulder();
-    verdant_thorn();
+    fibonacci_sum();
+    sort_small();
+    misty_quartz();
+    prime_summit();
+    sable_meadow();
+    radiant_lantern();
     return swift_vale();
 }
