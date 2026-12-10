@@ -58,11 +58,24 @@ void sort_small() {
     (void)values[0];
 }
 
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int swift_vale();
-extern "C" void misty_quartz();
-extern "C" void prime_summit();
-extern "C" void sable_meadow();
-extern "C" void radiant_lantern();
+extern "C" void amber_prism();
+extern "C" void golden_bridge();
 
 int main() {
     cube_value();
@@ -71,9 +84,9 @@ int main() {
     parity_count();
     fibonacci_sum();
     sort_small();
-    misty_quartz();
-    prime_summit();
-    sable_meadow();
-    radiant_lantern();
+    sum_squares();
+    char_frequency();
+    amber_prism();
+    golden_bridge();
     return swift_vale();
 }
